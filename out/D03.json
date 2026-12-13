@@ -1,0 +1,166 @@
+{
+  "document_id" : "D03",
+  "catalog_version" : "1.0",
+  "model" : "offline/curated-fixture-v1",
+  "flags" : [ ],
+  "cases" : [ {
+    "case_index" : 0,
+    "label" : "Patient (initials withheld)",
+    "fields" : {
+      "patient_initials" : {
+        "status" : "unknown",
+        "note" : "withheld at the patient's request"
+      },
+      "patient_age_years" : {
+        "status" : "extracted",
+        "value" : 45,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Age: 45",
+          "start" : 305,
+          "end" : 312
+        } ]
+      },
+      "patient_sex" : {
+        "status" : "extracted",
+        "value" : "male",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Sex: Male",
+          "start" : 313,
+          "end" : 322
+        } ]
+      },
+      "suspect_drug_name" : {
+        "status" : "extracted",
+        "value" : "ibuprofen",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Ibuprofen 400 mg tablets",
+          "start" : 355,
+          "end" : 379
+        } ]
+      },
+      "suspect_drug_dose_value" : {
+        "status" : "extracted",
+        "value" : 400,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Ibuprofen 400 mg tablets",
+          "start" : 355,
+          "end" : 379
+        } ]
+      },
+      "suspect_drug_dose_unit" : {
+        "status" : "extracted",
+        "value" : "mg",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Ibuprofen 400 mg tablets",
+          "start" : 355,
+          "end" : 379
+        } ]
+      },
+      "suspect_drug_route" : {
+        "status" : "extracted",
+        "value" : "oral",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "one tablet by mouth three times a day with food",
+          "start" : 381,
+          "end" : 428
+        } ]
+      },
+      "suspect_drug_start_date" : {
+        "status" : "extracted",
+        "value" : "2026-04-03",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Treatment started: 03/04/2026",
+          "start" : 471,
+          "end" : 500
+        } ]
+      },
+      "event_terms" : {
+        "status" : "extracted",
+        "value" : [ "upper gastrointestinal bleed", "duodenal ulcer" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "upper gastrointestinal bleed from a duodenal ulcer was confirmed by endoscopy",
+          "start" : 669,
+          "end" : 746
+        } ]
+      },
+      "event_onset_date" : {
+        "status" : "extracted",
+        "value" : "2026-04-28",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "On 28/04/2026 the patient passed black tarry stools",
+          "start" : 541,
+          "end" : 592
+        } ]
+      },
+      "event_outcome" : {
+        "status" : "extracted",
+        "value" : "recovered",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Recovered.",
+          "start" : 994,
+          "end" : 1004
+        } ]
+      },
+      "seriousness_criteria" : {
+        "status" : "extracted",
+        "value" : [ "hospitalization" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "was admitted for three nights",
+          "start" : 841,
+          "end" : 870
+        } ]
+      },
+      "reporter_type" : {
+        "status" : "extracted",
+        "value" : "nurse",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Nurse Prescriber",
+          "start" : 41,
+          "end" : 57
+        } ]
+      },
+      "report_date" : {
+        "status" : "extracted",
+        "value" : "2026-05-15",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Report completed: 15/05/2026",
+          "start" : 131,
+          "end" : 159
+        } ]
+      },
+      "country" : {
+        "status" : "extracted",
+        "value" : "GB",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Stockport, Greater Manchester, United Kingdom",
+          "start" : 84,
+          "end" : 129
+        } ]
+      },
+      "concomitant_drugs" : {
+        "status" : "extracted",
+        "value" : [ ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "None. The patient does not take any regular medication and denies over-the-counter aspirin use.",
+          "start" : 889,
+          "end" : 984
+        } ]
+      }
+    }
+  } ]
+}

@@ -1,0 +1,319 @@
+{
+  "document_id" : "D04",
+  "catalog_version" : "1.0",
+  "model" : "offline/curated-fixture-v1",
+  "flags" : [ "multiple_patients" ],
+  "cases" : [ {
+    "case_index" : 0,
+    "label" : "Mother",
+    "fields" : {
+      "patient_initials" : {
+        "status" : "extracted",
+        "value" : "PRD",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Mrs P.R.D.",
+          "start" : 405,
+          "end" : 415
+        } ]
+      },
+      "patient_age_years" : {
+        "status" : "extracted",
+        "value" : 29,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "29 years old",
+          "start" : 417,
+          "end" : 429
+        } ]
+      },
+      "patient_sex" : {
+        "status" : "extracted",
+        "value" : "female",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Mrs P.R.D., 29 years old",
+          "start" : 405,
+          "end" : 429
+        } ]
+      },
+      "suspect_drug_name" : {
+        "status" : "extracted",
+        "value" : "sertraline",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "sertraline 50 mg tablets",
+          "start" : 442,
+          "end" : 466
+        } ]
+      },
+      "suspect_drug_dose_value" : {
+        "status" : "extracted",
+        "value" : 50,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "sertraline 50 mg tablets",
+          "start" : 442,
+          "end" : 466
+        } ]
+      },
+      "suspect_drug_dose_unit" : {
+        "status" : "extracted",
+        "value" : "mg",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "sertraline 50 mg tablets",
+          "start" : 442,
+          "end" : 466
+        } ]
+      },
+      "suspect_drug_route" : {
+        "status" : "extracted",
+        "value" : "oral",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "sertraline 50 mg tablets orally once daily",
+          "start" : 442,
+          "end" : 484
+        } ]
+      },
+      "suspect_drug_start_date" : {
+        "status" : "extracted",
+        "value" : "2025-10-14",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "started by her psychiatrist on 14 October 2025",
+          "start" : 529,
+          "end" : 575
+        } ]
+      },
+      "event_terms" : {
+        "status" : "extracted",
+        "value" : [ "hyponatraemia", "SIADH" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "A diagnosis of hyponatraemia secondary to sertraline (SIADH) was made",
+          "start" : 885,
+          "end" : 954
+        } ]
+      },
+      "event_onset_date" : {
+        "status" : "extracted",
+        "value" : "2026-05-22",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "on 22 May 2026, she presented with headache",
+          "start" : 772,
+          "end" : 815
+        } ]
+      },
+      "event_outcome" : {
+        "status" : "extracted",
+        "value" : "recovered",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "She has recovered.",
+          "start" : 1069,
+          "end" : 1087
+        } ]
+      },
+      "seriousness_criteria" : {
+        "status" : "extracted",
+        "value" : [ "hospitalization" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Both patients remain in hospital at the time of this report.",
+          "start" : 1665,
+          "end" : 1725
+        } ]
+      },
+      "reporter_type" : {
+        "status" : "extracted",
+        "value" : "physician",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Dr Meera Kulkarni, MD (Obstetrics)",
+          "start" : 1746,
+          "end" : 1780
+        } ]
+      },
+      "report_date" : {
+        "status" : "extracted",
+        "value" : "2026-06-08",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Date: 8 June 2026",
+          "start" : 92,
+          "end" : 109
+        } ]
+      },
+      "country" : {
+        "status" : "extracted",
+        "value" : "IN",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Pune, Maharashtra, India",
+          "start" : 66,
+          "end" : 90
+        } ]
+      },
+      "concomitant_drugs" : {
+        "status" : "extracted",
+        "value" : [ "iron", "folic acid" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "routine iron and folic acid supplements.",
+          "start" : 704,
+          "end" : 744
+        } ]
+      }
+    }
+  }, {
+    "case_index" : 1,
+    "label" : "Infant",
+    "fields" : {
+      "patient_initials" : {
+        "status" : "extracted",
+        "value" : "RD",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "initials recorded as Baby R.D.",
+          "start" : 1113,
+          "end" : 1143
+        } ]
+      },
+      "patient_age_years" : {
+        "status" : "extracted",
+        "value" : 0,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "The baby, a boy",
+          "start" : 1096,
+          "end" : 1111
+        } ]
+      },
+      "patient_sex" : {
+        "status" : "extracted",
+        "value" : "male",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "The baby, a boy",
+          "start" : 1096,
+          "end" : 1111
+        } ]
+      },
+      "suspect_drug_name" : {
+        "status" : "extracted",
+        "value" : "sertraline",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "attributed to in-utero exposure to sertraline",
+          "start" : 1445,
+          "end" : 1490
+        } ]
+      },
+      "suspect_drug_dose_value" : {
+        "status" : "unknown",
+        "note" : "No value could be determined."
+      },
+      "suspect_drug_dose_unit" : {
+        "status" : "unknown",
+        "note" : "No value could be determined."
+      },
+      "suspect_drug_route" : {
+        "status" : "extracted",
+        "value" : "other",
+        "confidence" : "medium",
+        "provenance" : [ {
+          "quote" : "in-utero exposure to sertraline",
+          "start" : 1459,
+          "end" : 1490
+        } ]
+      },
+      "suspect_drug_start_date" : {
+        "status" : "unknown",
+        "note" : "No value could be determined."
+      },
+      "event_terms" : {
+        "status" : "extracted",
+        "value" : [ "neonatal adaptation syndrome" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "diagnosed neonatal adaptation syndrome attributed to in-utero exposure to sertraline",
+          "start" : 1406,
+          "end" : 1490
+        } ]
+      },
+      "event_onset_date" : {
+        "status" : "extracted",
+        "value" : "2026-06-04",
+        "confidence" : "medium",
+        "provenance" : [ {
+          "quote" : "Within the first 24 hours of life he developed",
+          "start" : 1218,
+          "end" : 1264
+        } ]
+      },
+      "event_outcome" : {
+        "status" : "extracted",
+        "value" : "recovering",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "symptoms are settling; at the time of writing he is feeding better",
+          "start" : 1545,
+          "end" : 1611
+        } ]
+      },
+      "seriousness_criteria" : {
+        "status" : "extracted",
+        "value" : [ "hospitalization" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "remains under observation in the neonatal unit",
+          "start" : 1616,
+          "end" : 1662
+        } ]
+      },
+      "reporter_type" : {
+        "status" : "extracted",
+        "value" : "physician",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Dr Sanjay Pathak, DM (Neonatology)",
+          "start" : 1781,
+          "end" : 1815
+        } ]
+      },
+      "report_date" : {
+        "status" : "extracted",
+        "value" : "2026-06-08",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Date: 8 June 2026",
+          "start" : 92,
+          "end" : 109
+        } ]
+      },
+      "country" : {
+        "status" : "extracted",
+        "value" : "IN",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Pune, Maharashtra, India",
+          "start" : 66,
+          "end" : 90
+        } ]
+      },
+      "concomitant_drugs" : {
+        "status" : "extracted",
+        "value" : [ ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "The infant did not receive any medicine himself.",
+          "start" : 1492,
+          "end" : 1540
+        } ]
+      }
+    }
+  } ]
+}

@@ -1,0 +1,172 @@
+{
+  "document_id" : "D08",
+  "catalog_version" : "1.0",
+  "model" : "offline/curated-fixture-v1",
+  "flags" : [ ],
+  "cases" : [ {
+    "case_index" : 0,
+    "label" : "H.M.N.",
+    "fields" : {
+      "patient_initials" : {
+        "status" : "extracted",
+        "value" : "HMN",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Initials: H.M.N.",
+          "start" : 717,
+          "end" : 733
+        } ]
+      },
+      "patient_age_years" : {
+        "status" : "extracted",
+        "value" : 72,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "age 72 years at the time of the events described below",
+          "start" : 767,
+          "end" : 821
+        } ]
+      },
+      "patient_sex" : {
+        "status" : "extracted",
+        "value" : "female",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Sex: Female",
+          "start" : 734,
+          "end" : 745
+        } ]
+      },
+      "suspect_drug_name" : {
+        "status" : "extracted",
+        "value" : "methotrexate",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Methotrexate 2.5 mg tablets (oral)",
+          "start" : 1832,
+          "end" : 1866
+        } ]
+      },
+      "suspect_drug_dose_value" : {
+        "status" : "extracted",
+        "value" : 20,
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "increased the dose of methotrexate to 20 mg orally once weekly from that date",
+          "start" : 2482,
+          "end" : 2559
+        } ]
+      },
+      "suspect_drug_dose_unit" : {
+        "status" : "extracted",
+        "value" : "mg",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "increased the dose of methotrexate to 20 mg orally once weekly from that date",
+          "start" : 2482,
+          "end" : 2559
+        } ]
+      },
+      "suspect_drug_route" : {
+        "status" : "extracted",
+        "value" : "oral",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Methotrexate 2.5 mg tablets (oral)",
+          "start" : 1832,
+          "end" : 1866
+        } ]
+      },
+      "suspect_drug_start_date" : {
+        "status" : "extracted",
+        "value" : "2025-10-07",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Methotrexate was started by the rheumatology service on 7 October 2025",
+          "start" : 1869,
+          "end" : 1939
+        } ]
+      },
+      "event_terms" : {
+        "status" : "extracted",
+        "value" : [ "pancytopenia", "oral mucositis", "neutropenic sepsis" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Methotrexate toxicity with pancytopenia, severe oral mucositis and neutropenic sepsis",
+          "start" : 5603,
+          "end" : 5688
+        } ]
+      },
+      "event_onset_date" : {
+        "status" : "extracted",
+        "value" : "2026-03-19",
+        "confidence" : "medium",
+        "provenance" : [ {
+          "quote" : "onset of mucositis on or about 19 March 2026",
+          "start" : 10947,
+          "end" : 10991
+        } ]
+      },
+      "event_outcome" : {
+        "status" : "extracted",
+        "value" : "fatal",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "The patient died at 04:35 on 30 March 2026",
+          "start" : 10093,
+          "end" : 10135
+        } ]
+      },
+      "seriousness_criteria" : {
+        "status" : "extracted",
+        "value" : [ "death", "life_threatening", "hospitalization" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Death                          Yes\n  Life-threatening               Yes\n  Hospitalisation                Yes",
+          "start" : 10535,
+          "end" : 10643
+        } ]
+      },
+      "reporter_type" : {
+        "status" : "extracted",
+        "value" : "physician",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Dr Priya Natarajan, Consultant Rheumatologist (reporting clinician)",
+          "start" : 12385,
+          "end" : 12452
+        } ]
+      },
+      "report_date" : {
+        "status" : "extracted",
+        "value" : "2026-04-14",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Date of this report: 14 April 2026",
+          "start" : 12549,
+          "end" : 12583
+        } ]
+      },
+      "country" : {
+        "status" : "extracted",
+        "value" : "NZ",
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Wellington, New Zealand",
+          "start" : 82,
+          "end" : 105
+        } ]
+      },
+      "concomitant_drugs" : {
+        "status" : "extracted",
+        "value" : [ "folic acid", "omeprazole", "cilazapril", "paracetamol", "zoledronic acid" ],
+        "confidence" : "high",
+        "provenance" : [ {
+          "quote" : "Folic acid          5 mg once weekly (Thursdays)    Oral    Oct 2025     Methotrexate supplementation\n  Omeprazole          20 mg once daily                Oral    2017         Reflux disease\n  Cilazapril          2.5 mg once daily               Oral    2008         Hypertension\n  Paracetamol         1 g up to four times daily PRN  Oral    2019         Arthritis pain\n  Zoledronic acid     5 mg once yearly                IV      2023         Osteoporosis (last Aug 2025)",
+          "start" : 3103,
+          "end" : 3576
+        } ]
+      }
+    }
+  } ]
+}
