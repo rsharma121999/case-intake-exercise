@@ -22,13 +22,16 @@ This runs the Java pipeline in offline replay mode. Pass an alternate catalog pa
 
 ## Run extraction with a model
 
-The provider adapter uses Google's Gemini API. Set `GEMINI_API_KEY` in your shell and optionally `GEMINI_MODEL` (default `gemini-2.0-flash`), then run:
+The provider adapter makes real requests to Google's Gemini API in live mode. Set `GEMINI_API_KEY` in your shell and optionally `GEMINI_MODEL` (default `gemini-2.0-flash`), then run:
 
 ```sh
-GEMINI_API_KEY=your-key ./mvnw -q spring-boot:run -Dspring-boot.run.arguments="--spring.main.web-application-type=none --pipeline.run=true --pipeline.mode=live"
+read -s GEMINI_API_KEY
+export GEMINI_API_KEY
+export GEMINI_MODEL=gemini-2.0-flash # optional
+./run-gemini.sh
 ```
 
-The key is read only from the environment. Live requests and responses are written to `fixtures/<document-id>.json` without logging the key. Review generated fixtures before committing them.
+Set the key securely in your local shell before running (for example, enter `read -s GEMINI_API_KEY` and press Enter, paste the key at the hidden prompt, then run `export GEMINI_API_KEY`). Do not put it in a command, file, or commit. The script refuses to run if the key is missing. Live requests and responses are written to `fixtures/<document-id>.json` without recording the key. Review generated fixtures before committing them; live mode processes every `D##.txt` document and replaces the corresponding fixture and output files.
 
 ## Tests and checks
 

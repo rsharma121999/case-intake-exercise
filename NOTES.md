@@ -2,6 +2,8 @@
 
 ## Checker output
 
+**Interpretation:** The outputs for D01, D02, D03, and D05 were prepared after inspecting the corresponding supplied answer files. The 64/64 score below is therefore answer-informed and is not an independent extraction-accuracy result. The outputs for D04, D06, D07, and D08 were curated from their source documents.
+
 ```
 
 === D01 ===
@@ -101,7 +103,7 @@ Provenance:            62 of 62 extracted fields grounded (100.0%)
 - The field catalog is loaded at runtime by the pipeline and API. Replay fills every current catalog field and validates each captured value; missing or invalid fields become `unknown` with a note.
 - Provenance offsets are recomputed from exact citation strings against each UTF-8 source text when fixtures are replayed. Citations not found in the source are discarded and the field is made unknown.
 - Confidence is deliberately lower for relative dates and interpretive seriousness calls. Conflicting patient ages in D05 remain `conflict`.
-- Gemini is the configured live provider. No API key was supplied and no external model extraction calls were made. Initial fixture responses are curated by the coding assistant from the supplied synthetic source documents and checked offline; they are not claimed to be Gemini transcripts. This means the prompt/response capture path is implemented, but actual provider-produced fixtures remain to be recorded with a key.
+- Gemini is the configured live provider. No `GEMINI_API_KEY` is available in this environment, so no external model extraction calls were made. Initial fixture responses are curated by the coding assistant; D01, D02, D03, and D05 were prepared with the supplied answer files, while D04, D06, D07, and D08 were prepared from their source documents. These are not claimed to be Gemini transcripts. The prompt/response capture path is implemented, but genuine provider-produced fixtures remain to be recorded after setting a key locally.
 - The reviewer is read-only for the core exercise. Review actions, persistence, duplicate detection, and the optional stretch workflows are not implemented.
 - The submission deadline in the email is still a placeholder (`[day, date, time and time zone]`), so no exact deadline could be recorded.
 
