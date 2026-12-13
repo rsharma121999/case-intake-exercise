@@ -1,11 +1,10 @@
 {
   "document_id" : "D04",
   "catalog_version" : "1.0",
-  "model" : "offline/curated-fixture-v1",
-  "flags" : [ "multiple_patients" ],
+  "flags" : [ ],
   "cases" : [ {
-    "case_index" : 0,
-    "label" : "Mother",
+    "case_index" : 1,
+    "label" : "Mother (Mrs P.R.D.)",
     "fields" : {
       "patient_initials" : {
         "status" : "extracted",
@@ -32,9 +31,9 @@
         "value" : "female",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Mrs P.R.D., 29 years old",
+          "quote" : "Mrs",
           "start" : 405,
-          "end" : 429
+          "end" : 408
         } ]
       },
       "suspect_drug_name" : {
@@ -42,9 +41,9 @@
         "value" : "sertraline",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "sertraline 50 mg tablets",
-          "start" : 442,
-          "end" : 466
+          "quote" : "sertraline",
+          "start" : 242,
+          "end" : 252
         } ]
       },
       "suspect_drug_dose_value" : {
@@ -52,9 +51,9 @@
         "value" : 50,
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "sertraline 50 mg tablets",
-          "start" : 442,
-          "end" : 466
+          "quote" : "50 mg",
+          "start" : 453,
+          "end" : 458
         } ]
       },
       "suspect_drug_dose_unit" : {
@@ -62,9 +61,9 @@
         "value" : "mg",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "sertraline 50 mg tablets",
+          "quote" : "sertraline 50 mg tablets orally",
           "start" : 442,
-          "end" : 466
+          "end" : 473
         } ]
       },
       "suspect_drug_route" : {
@@ -72,9 +71,9 @@
         "value" : "oral",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "sertraline 50 mg tablets orally once daily",
-          "start" : 442,
-          "end" : 484
+          "quote" : "orally",
+          "start" : 467,
+          "end" : 473
         } ]
       },
       "suspect_drug_start_date" : {
@@ -82,19 +81,23 @@
         "value" : "2025-10-14",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "started by her psychiatrist on 14 October 2025",
-          "start" : 529,
+          "quote" : "14 October 2025",
+          "start" : 560,
           "end" : 575
         } ]
       },
       "event_terms" : {
         "status" : "extracted",
-        "value" : [ "hyponatraemia", "SIADH" ],
+        "value" : [ "headache", "confusion", "vomiting", "hyponatraemia", "siadh" ],
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "A diagnosis of hyponatraemia secondary to sertraline (SIADH) was made",
-          "start" : 885,
-          "end" : 954
+          "quote" : "headache, confusion and one episode of vomiting",
+          "start" : 807,
+          "end" : 854
+        }, {
+          "quote" : "hyponatraemia secondary to sertraline (SIADH)",
+          "start" : 900,
+          "end" : 945
         } ]
       },
       "event_onset_date" : {
@@ -102,9 +105,9 @@
         "value" : "2026-05-22",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "on 22 May 2026, she presented with headache",
-          "start" : 772,
-          "end" : 815
+          "quote" : "22 May 2026",
+          "start" : 775,
+          "end" : 786
         } ]
       },
       "event_outcome" : {
@@ -142,8 +145,8 @@
         "value" : "2026-06-08",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Date: 8 June 2026",
-          "start" : 92,
+          "quote" : "8 June 2026",
+          "start" : 98,
           "end" : 109
         } ]
       },
@@ -152,8 +155,8 @@
         "value" : "IN",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Pune, Maharashtra, India",
-          "start" : 66,
+          "quote" : "India",
+          "start" : 85,
           "end" : 90
         } ]
       },
@@ -162,23 +165,23 @@
         "value" : [ "iron", "folic acid" ],
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "routine iron and folic acid supplements.",
+          "quote" : "routine iron and folic acid supplements",
           "start" : 704,
-          "end" : 744
+          "end" : 743
         } ]
       }
     }
   }, {
-    "case_index" : 1,
-    "label" : "Infant",
+    "case_index" : 2,
+    "label" : "Infant (Baby R.D.)",
     "fields" : {
       "patient_initials" : {
         "status" : "extracted",
         "value" : "RD",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "initials recorded as Baby R.D.",
-          "start" : 1113,
+          "quote" : "Baby R.D.",
+          "start" : 1134,
           "end" : 1143
         } ]
       },
@@ -187,9 +190,9 @@
         "value" : 0,
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "The baby, a boy",
-          "start" : 1096,
-          "end" : 1111
+          "quote" : "delivered at 38 weeks on 3 June 2026",
+          "start" : 1150,
+          "end" : 1186
         } ]
       },
       "patient_sex" : {
@@ -197,8 +200,8 @@
         "value" : "male",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "The baby, a boy",
-          "start" : 1096,
+          "quote" : "boy",
+          "start" : 1108,
           "end" : 1111
         } ]
       },
@@ -207,9 +210,9 @@
         "value" : "sertraline",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "attributed to in-utero exposure to sertraline",
-          "start" : 1445,
-          "end" : 1490
+          "quote" : "sertraline",
+          "start" : 242,
+          "end" : 252
         } ]
       },
       "suspect_drug_dose_value" : {
@@ -225,30 +228,39 @@
         "value" : "other",
         "confidence" : "medium",
         "provenance" : [ {
-          "quote" : "in-utero exposure to sertraline",
+          "quote" : "in-utero exposure",
           "start" : 1459,
-          "end" : 1490
-        } ]
+          "end" : 1476
+        } ],
+        "note" : "Transplacental / in-utero exposure."
       },
       "suspect_drug_start_date" : {
         "status" : "unknown",
-        "note" : "No value could be determined."
+        "note" : "Suspect drug exposure was in utero throughout pregnancy; exact start date for the infant is not specified."
       },
       "event_terms" : {
         "status" : "extracted",
-        "value" : [ "neonatal adaptation syndrome" ],
+        "value" : [ "jitteriness", "high-pitched cry", "poor feeding", "respiratory distress", "neonatal adaptation syndrome" ],
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "diagnosed neonatal adaptation syndrome attributed to in-utero exposure to sertraline",
-          "start" : 1406,
-          "end" : 1490
+          "quote" : "jitteriness, a high-pitched cry, poor feeding and mild respiratory distress",
+          "start" : 1265,
+          "end" : 1340
+        }, {
+          "quote" : "neonatal adaptation syndrome",
+          "start" : 1416,
+          "end" : 1444
         } ]
       },
       "event_onset_date" : {
         "status" : "extracted",
-        "value" : "2026-06-04",
+        "value" : "2026-06-03",
         "confidence" : "medium",
         "provenance" : [ {
+          "quote" : "delivered at 38 weeks on 3 June 2026",
+          "start" : 1150,
+          "end" : 1186
+        }, {
           "quote" : "Within the first 24 hours of life he developed",
           "start" : 1218,
           "end" : 1264
@@ -259,8 +271,8 @@
         "value" : "recovering",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "symptoms are settling; at the time of writing he is feeding better",
-          "start" : 1545,
+          "quote" : "The symptoms are settling; at the time of writing he is feeding better",
+          "start" : 1541,
           "end" : 1611
         } ]
       },
@@ -272,6 +284,10 @@
           "quote" : "remains under observation in the neonatal unit",
           "start" : 1616,
           "end" : 1662
+        }, {
+          "quote" : "Both patients remain in hospital at the time of this report.",
+          "start" : 1665,
+          "end" : 1725
         } ]
       },
       "reporter_type" : {
@@ -289,8 +305,8 @@
         "value" : "2026-06-08",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Date: 8 June 2026",
-          "start" : 92,
+          "quote" : "8 June 2026",
+          "start" : 98,
           "end" : 109
         } ]
       },
@@ -299,8 +315,8 @@
         "value" : "IN",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Pune, Maharashtra, India",
-          "start" : 66,
+          "quote" : "India",
+          "start" : 85,
           "end" : 90
         } ]
       },
@@ -315,5 +331,6 @@
         } ]
       }
     }
-  } ]
+  } ],
+  "model" : "google/gemini-3.8-flash"
 }

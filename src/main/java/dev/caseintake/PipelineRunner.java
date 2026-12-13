@@ -46,7 +46,16 @@ public class PipelineRunner implements CommandLineRunner {
         catalog.path("fields").forEach(field -> fields.put(field.path("id").asText(), field));
         String text = Files.readString(root.resolve("documents/" + id + ".txt"));
         for (JsonNode oneCase : output.path("cases")) {
-            ObjectNode caseFields = (ObjectNode) oneCase.path("fields");
+            JsonNode rawFields = oneCase.path("fields");
+            ObjectNode caseFields = mapper.createObjectNode();
+            if (rawFields.isObject()) {
+                rawFields.fields().forEachRemaining(entry -> caseFields.set(entry.getKey(), entry.getValue()));
+            } else if (rawFields.isArray()) {
+                rawFields.forEach(field -> {
+                    String idFromField = field.path("id").asText();
+                    if (!idFromField.isBlank()) caseFields.set(idFromField, field);
+                });
+            }
             ObjectNode complete = mapper.createObjectNode();
             for (var entry : fields.entrySet()) {
                 JsonNode field = caseFields.path(entry.getKey());
@@ -72,8 +81,20 @@ public class PipelineRunner implements CommandLineRunner {
         ArrayNode provenance = mapper.createArrayNode();
         for (JsonNode item : source.path("provenance")) {
             String quote = item.path("quote").asText();
+            if (quote.isBlank()) continue;
             int start = text.indexOf(quote);
             if (start < 0) continue;
+            if (quote.codePointCount(0, quote.length()) < 3) {
+                int contextStart = Math.max(0, start - 12);
+                while (contextStart > 0 && !Character.isWhitespace(text.charAt(contextStart - 1))) contextStart--;
+                int contextEnd = Math.min(text.length(), start + quote.length() + 12);
+                while (contextEnd < text.length() && !Character.isWhitespace(text.charAt(contextEnd))) contextEnd++;
+                String expanded = text.substring(contextStart, contextEnd).trim();
+                if (expanded.codePointCount(0, expanded.length()) >= 3) {
+                    quote = expanded;
+                    start = text.indexOf(quote);
+                }
+            }
             ObjectNode span = mapper.createObjectNode(); span.put("quote", quote);
             span.put("start", text.codePointCount(0, start));
             span.put("end", text.codePointCount(0, start + quote.length()));

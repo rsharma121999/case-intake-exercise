@@ -1,19 +1,18 @@
 {
   "document_id" : "D02",
   "catalog_version" : "1.0",
-  "model" : "offline/curated-fixture-v1",
   "flags" : [ ],
   "cases" : [ {
-    "case_index" : 0,
-    "label" : "Mr J.T.O.",
+    "case_index" : 1,
+    "label" : "Mr J.T.O. - Atorvastatin-induced liver injury",
     "fields" : {
       "patient_initials" : {
         "status" : "extracted",
         "value" : "JTO",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Mr J.T.O.",
-          "start" : 53,
+          "quote" : "J.T.O.",
+          "start" : 56,
           "end" : 62
         } ]
       },
@@ -22,8 +21,8 @@
         "value" : 67,
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Age: 67 years",
-          "start" : 72,
+          "quote" : "67 years",
+          "start" : 77,
           "end" : 85
         } ]
       },
@@ -32,8 +31,8 @@
         "value" : "male",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Sex: Male",
-          "start" : 95,
+          "quote" : "Male",
+          "start" : 100,
           "end" : 104
         } ]
       },
@@ -42,9 +41,9 @@
         "value" : "atorvastatin",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Atorvastatin 40 mg orally once daily at night",
-          "start" : 537,
-          "end" : 582
+          "quote" : "atorvastatin",
+          "start" : 1215,
+          "end" : 1227
         } ]
       },
       "suspect_drug_dose_value" : {
@@ -52,9 +51,9 @@
         "value" : 40,
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Atorvastatin 40 mg orally once daily at night",
+          "quote" : "Atorvastatin 40 mg orally once",
           "start" : 537,
-          "end" : 582
+          "end" : 567
         } ]
       },
       "suspect_drug_dose_unit" : {
@@ -62,9 +61,9 @@
         "value" : "mg",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Atorvastatin 40 mg orally once daily at night",
-          "start" : 537,
-          "end" : 582
+          "quote" : "metformin 1000 mg orally twice",
+          "start" : 411,
+          "end" : 441
         } ]
       },
       "suspect_drug_route" : {
@@ -72,9 +71,9 @@
         "value" : "oral",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Atorvastatin 40 mg orally once daily at night",
-          "start" : 537,
-          "end" : 582
+          "quote" : "orally",
+          "start" : 429,
+          "end" : 435
         } ]
       },
       "suspect_drug_start_date" : {
@@ -82,19 +81,31 @@
         "value" : "2025-11-20",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "started by his general practitioner on 20 November 2025",
-          "start" : 587,
+          "quote" : "20 November 2025",
+          "start" : 626,
           "end" : 642
         } ]
       },
       "event_terms" : {
         "status" : "extracted",
-        "value" : [ "drug-induced liver injury" ],
+        "value" : [ "drug-induced liver injury", "fatigue", "dark urine", "yellowing of the eyes" ],
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Acute drug-induced liver injury, hepatocellular pattern",
-          "start" : 1144,
-          "end" : 1199
+          "quote" : "drug-induced liver injury",
+          "start" : 1150,
+          "end" : 1175
+        }, {
+          "quote" : "fatigue",
+          "start" : 302,
+          "end" : 309
+        }, {
+          "quote" : "dark urine",
+          "start" : 311,
+          "end" : 321
+        }, {
+          "quote" : "yellowing of the eyes",
+          "start" : 326,
+          "end" : 347
         } ]
       },
       "event_onset_date" : {
@@ -102,19 +113,20 @@
         "value" : "2026-01-04",
         "confidence" : "medium",
         "provenance" : [ {
-          "quote" : "Onset of symptoms was approximately 4 January 2026",
-          "start" : 1229,
+          "quote" : "4 January 2026",
+          "start" : 1265,
           "end" : 1279
-        } ]
+        } ],
+        "note" : "Document states onset of symptoms was approximately 4 January 2026."
       },
       "event_outcome" : {
         "status" : "extracted",
         "value" : "recovering",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Improving at discharge, not yet fully recovered",
+          "quote" : "Improving at discharge, not yet fully recovered.",
           "start" : 1516,
-          "end" : 1563
+          "end" : 1564
         } ]
       },
       "seriousness_criteria" : {
@@ -122,9 +134,9 @@
         "value" : [ "hospitalization" ],
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Admission date: 18 January 2026",
+          "quote" : "Admission date: 18 January 2026     Discharge date: 29 January 2026",
           "start" : 105,
-          "end" : 136
+          "end" : 172
         } ]
       },
       "reporter_type" : {
@@ -142,8 +154,8 @@
         "value" : "2026-02-02",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Report prepared: 2 February 2026",
-          "start" : 210,
+          "quote" : "2 February 2026",
+          "start" : 227,
           "end" : 242
         } ]
       },
@@ -152,8 +164,8 @@
         "value" : "IE",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Country: Ireland",
-          "start" : 243,
+          "quote" : "Ireland",
+          "start" : 252,
           "end" : 259
         } ]
       },
@@ -162,11 +174,16 @@
         "value" : [ "metformin", "amlodipine" ],
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Metformin and amlodipine were continued.",
-          "start" : 1337,
-          "end" : 1377
+          "quote" : "metformin",
+          "start" : 411,
+          "end" : 420
+        }, {
+          "quote" : "amlodipine",
+          "start" : 502,
+          "end" : 512
         } ]
       }
     }
-  } ]
+  } ],
+  "model" : "google/gemini-3.8-flash"
 }

@@ -1,19 +1,18 @@
 {
   "document_id" : "D01",
   "catalog_version" : "1.0",
-  "model" : "offline/curated-fixture-v1",
   "flags" : [ ],
   "cases" : [ {
-    "case_index" : 0,
-    "label" : "Mrs M.K.",
+    "case_index" : 1,
+    "label" : "Mrs M.K. - amoxicillin adverse reaction",
     "fields" : {
       "patient_initials" : {
         "status" : "extracted",
         "value" : "MK",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Mrs M.K.",
-          "start" : 276,
+          "quote" : "M.K.",
+          "start" : 280,
           "end" : 284
         } ]
       },
@@ -32,8 +31,8 @@
         "value" : "female",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "54-year-old woman",
-          "start" : 288,
+          "quote" : "woman",
+          "start" : 300,
           "end" : 305
         } ]
       },
@@ -42,9 +41,9 @@
         "value" : "amoxicillin",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "amoxicillin 500 mg capsules",
+          "quote" : "amoxicillin",
           "start" : 373,
-          "end" : 400
+          "end" : 384
         } ]
       },
       "suspect_drug_dose_value" : {
@@ -52,9 +51,9 @@
         "value" : 500,
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "amoxicillin 500 mg capsules",
-          "start" : 373,
-          "end" : 400
+          "quote" : "500",
+          "start" : 385,
+          "end" : 388
         } ]
       },
       "suspect_drug_dose_unit" : {
@@ -62,9 +61,9 @@
         "value" : "mg",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "amoxicillin 500 mg capsules",
+          "quote" : "amoxicillin 500 mg capsules, one",
           "start" : 373,
-          "end" : 400
+          "end" : 405
         } ]
       },
       "suspect_drug_route" : {
@@ -72,9 +71,9 @@
         "value" : "oral",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "one capsule orally three times daily",
-          "start" : 402,
-          "end" : 438
+          "quote" : "orally",
+          "start" : 414,
+          "end" : 420
         } ]
       },
       "suspect_drug_start_date" : {
@@ -82,19 +81,19 @@
         "value" : "2026-03-02",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "She took the first dose on 2 March 2026",
-          "start" : 481,
+          "quote" : "2 March 2026",
+          "start" : 508,
           "end" : 520
         } ]
       },
       "event_terms" : {
         "status" : "extracted",
-        "value" : [ "rash", "angioedema" ],
+        "value" : [ "pruritic maculopapular rash", "swelling of the lips", "periorbital swelling" ],
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "widespread pruritic maculopapular rash",
+          "quote" : "widespread pruritic maculopapular rash on the trunk and limbs, followed within hours by swelling of the lips and periorbital area",
           "start" : 555,
-          "end" : 593
+          "end" : 684
         } ]
       },
       "event_onset_date" : {
@@ -102,9 +101,9 @@
         "value" : "2026-03-04",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "On 4 March 2026 she developed",
-          "start" : 523,
-          "end" : 552
+          "quote" : "4 March 2026",
+          "start" : 526,
+          "end" : 538
         } ]
       },
       "event_outcome" : {
@@ -112,18 +111,18 @@
         "value" : "recovered",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "resolved completely by 7 March 2026",
+          "quote" : "resolved completely",
           "start" : 901,
-          "end" : 936
+          "end" : 920
         } ]
       },
       "seriousness_criteria" : {
         "status" : "extracted",
         "value" : [ "hospitalization" ],
-        "confidence" : "medium",
+        "confidence" : "high",
         "provenance" : [ {
-          "quote" : "was admitted for observation",
-          "start" : 728,
+          "quote" : "admitted for observation",
+          "start" : 732,
           "end" : 756
         } ]
       },
@@ -142,8 +141,8 @@
         "value" : "2026-03-10",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Date: 10 March 2026",
-          "start" : 68,
+          "quote" : "10 March 2026",
+          "start" : 74,
           "end" : 87
         } ]
       },
@@ -152,8 +151,8 @@
         "value" : "GB",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Leeds, United Kingdom",
-          "start" : 45,
+          "quote" : "United Kingdom",
+          "start" : 52,
           "end" : 66
         } ]
       },
@@ -168,5 +167,6 @@
         } ]
       }
     }
-  } ]
+  } ],
+  "model" : "google/gemini-3.8-flash"
 }

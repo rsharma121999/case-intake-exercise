@@ -18,7 +18,7 @@ The API starts on `http://localhost:8080`; Vite serves the UI on `http://localho
 ./replay.sh
 ```
 
-This runs the Java pipeline in offline replay mode. Pass an alternate catalog path as the first argument to exercise catalog changes. Any recorded value that no longer validates, and any newly added field without fixture coverage, becomes `unknown` with an explanatory note.
+This runs the Java pipeline in offline replay mode. Pass an alternate catalog path as the first argument to exercise catalog changes. Any recorded value that no longer validates, and any newly added field without fixture coverage, becomes `unknown` with an explanatory note. Short citations are expanded from the source text to provide reviewer-readable context.
 
 ## Run extraction with a model
 

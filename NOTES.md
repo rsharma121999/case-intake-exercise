@@ -2,7 +2,7 @@
 
 ## Checker output
 
-**Interpretation:** The outputs for D01, D02, D03, and D05 were prepared after inspecting the corresponding supplied answer files. The 64/64 score below is therefore answer-informed and is not an independent extraction-accuracy result. The outputs for D04, D06, D07, and D08 were curated from their source documents.
+**Interpretation:** D01–D04 use recorded responses from Gemini 3.8 Flash. D05–D08 remain offline curated fixtures; D05 was prepared after inspecting its supplied answer file. The 64/64 answer score is therefore answer-informed for D05 and is not a wholly independent extraction-accuracy result.
 
 ```
 
@@ -101,9 +101,9 @@ Provenance:            62 of 62 extracted fields grounded (100.0%)
 ## Decisions and limitations
 
 - The field catalog is loaded at runtime by the pipeline and API. Replay fills every current catalog field and validates each captured value; missing or invalid fields become `unknown` with a note.
-- Provenance offsets are recomputed from exact citation strings against each UTF-8 source text when fixtures are replayed. Citations not found in the source are discarded and the field is made unknown.
+- Provenance offsets are recomputed against each UTF-8 source text when fixtures are replayed. Citations not found in the source are discarded and the field is made unknown; one- or two-character citations are expanded to a longer exact source excerpt for reviewer context.
 - Confidence is deliberately lower for relative dates and interpretive seriousness calls. Conflicting patient ages in D05 remain `conflict`.
-- Gemini is the configured live provider. Initial fixture responses are curated by the coding assistant; D01, D02, D03, and D05 were prepared with the supplied answer files, while D04, D06, D07, and D08 were prepared from their source documents. These are not claimed to be Gemini transcripts. The first live attempt on 2026-12-14 returned HTTP 404 because the configured default `gemini-2.0-flash` had been shut down. The default is now `gemini-3.8-flash`, the API key is sent in the `x-goog-api-key` header, and the live run still needs to be repeated with a valid local key. Genuine provider-produced fixtures remain to be recorded.
+- Gemini is the configured live provider. The first live attempt on 2026-12-14 returned HTTP 404 because the old `gemini-2.0-flash` model had been shut down. After switching to `gemini-3.8-flash`, a model lookup returned HTTP 200 and live generation produced fixtures for D01–D04. D04's response used a `fields` array; the pipeline now accepts both array and catalog-keyed object forms, and the prompt explicitly requests the object form. Replay then passed the checker with 62/62 grounded fields. Generation timed out on D05 after the two-minute request timeout; D05–D08 do not yet have Gemini-generated fixtures. The key is sent in the `x-goog-api-key` header and is not recorded. The provider client retries HTTP 429 and 5xx responses but not transport timeouts, which remains a limitation. The live run must be completed and its outputs reviewed.
 - The reviewer is read-only for the core exercise. Review actions, persistence, duplicate detection, and the optional stretch workflows are not implemented.
 - The submission deadline in the email is still a placeholder (`[day, date, time and time zone]`), so no exact deadline could be recorded.
 

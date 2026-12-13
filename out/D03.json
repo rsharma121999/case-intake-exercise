@@ -1,15 +1,14 @@
 {
   "document_id" : "D03",
   "catalog_version" : "1.0",
-  "model" : "offline/curated-fixture-v1",
   "flags" : [ ],
   "cases" : [ {
     "case_index" : 0,
-    "label" : "Patient (initials withheld)",
+    "label" : "Case 1",
     "fields" : {
       "patient_initials" : {
         "status" : "unknown",
-        "note" : "withheld at the patient's request"
+        "note" : "No value could be determined."
       },
       "patient_age_years" : {
         "status" : "extracted",
@@ -36,9 +35,9 @@
         "value" : "ibuprofen",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Ibuprofen 400 mg tablets",
+          "quote" : "Ibuprofen",
           "start" : 355,
-          "end" : 379
+          "end" : 364
         } ]
       },
       "suspect_drug_dose_value" : {
@@ -46,9 +45,9 @@
         "value" : 400,
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Ibuprofen 400 mg tablets",
-          "start" : 355,
-          "end" : 379
+          "quote" : "400 mg",
+          "start" : 365,
+          "end" : 371
         } ]
       },
       "suspect_drug_dose_unit" : {
@@ -56,9 +55,9 @@
         "value" : "mg",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Ibuprofen 400 mg tablets",
+          "quote" : "Ibuprofen 400 mg tablets, one",
           "start" : 355,
-          "end" : 379
+          "end" : 384
         } ]
       },
       "suspect_drug_route" : {
@@ -66,9 +65,9 @@
         "value" : "oral",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "one tablet by mouth three times a day with food",
-          "start" : 381,
-          "end" : 428
+          "quote" : "by mouth",
+          "start" : 392,
+          "end" : 400
         } ]
       },
       "suspect_drug_start_date" : {
@@ -83,12 +82,24 @@
       },
       "event_terms" : {
         "status" : "extracted",
-        "value" : [ "upper gastrointestinal bleed", "duodenal ulcer" ],
+        "value" : [ "black tarry stools", "felt faint", "upper gastrointestinal bleed", "duodenal ulcer" ],
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "upper gastrointestinal bleed from a duodenal ulcer was confirmed by endoscopy",
+          "quote" : "black tarry stools",
+          "start" : 574,
+          "end" : 592
+        }, {
+          "quote" : "felt faint",
+          "start" : 597,
+          "end" : 607
+        }, {
+          "quote" : "upper gastrointestinal bleed",
           "start" : 669,
-          "end" : 746
+          "end" : 697
+        }, {
+          "quote" : "duodenal ulcer",
+          "start" : 705,
+          "end" : 719
         } ]
       },
       "event_onset_date" : {
@@ -96,9 +107,9 @@
         "value" : "2026-04-28",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "On 28/04/2026 the patient passed black tarry stools",
+          "quote" : "On 28/04/2026 the patient passed black tarry stools and felt faint.",
           "start" : 541,
-          "end" : 592
+          "end" : 608
         } ]
       },
       "event_outcome" : {
@@ -116,9 +127,9 @@
         "value" : [ "hospitalization" ],
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "was admitted for three nights",
-          "start" : 841,
-          "end" : 870
+          "quote" : "admitted for three nights.",
+          "start" : 845,
+          "end" : 871
         } ]
       },
       "reporter_type" : {
@@ -126,9 +137,9 @@
         "value" : "nurse",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Nurse Prescriber",
-          "start" : 41,
-          "end" : 57
+          "quote" : "Advanced Nurse Practitioner (independent prescriber)",
+          "start" : 199,
+          "end" : 251
         } ]
       },
       "report_date" : {
@@ -146,8 +157,8 @@
         "value" : "GB",
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "Stockport, Greater Manchester, United Kingdom",
-          "start" : 84,
+          "quote" : "United Kingdom",
+          "start" : 115,
           "end" : 129
         } ]
       },
@@ -156,11 +167,12 @@
         "value" : [ ],
         "confidence" : "high",
         "provenance" : [ {
-          "quote" : "None. The patient does not take any regular medication and denies over-the-counter aspirin use.",
-          "start" : 889,
-          "end" : 984
+          "quote" : "OTHER MEDICINES\nNone.",
+          "start" : 873,
+          "end" : 894
         } ]
       }
     }
-  } ]
+  } ],
+  "model" : "google/gemini-3.8-flash"
 }
